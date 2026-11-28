@@ -51,8 +51,10 @@ Standard FastAPI auth flow: user logs in with username/password → backend issu
 
 ## Option 2: Reverse Proxy Auth (Tailscale Serve / NPM)
 
+> [NPM decommissioned 2026-11-27 — Tailscale Serve path remains valid; the "NPM-level" subsection below is historical.]
+
 ### How it works
-Let the reverse proxy handle auth. Tailscale Serve already provides TLS + network-level access control (only tailnet members can reach it). NPM can add HTTP Basic Auth on top.
+Let the reverse proxy handle auth. Tailscale Serve already provides TLS + network-level access control (only tailnet members can reach it). (NPM used to add HTTP Basic Auth on top — removed 2026-11-27.)
 
 ### Implementation
 **Backend changes:** None
